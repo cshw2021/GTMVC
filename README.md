@@ -9,7 +9,7 @@
 ## 🔗 Contents
 
 - [ ] [Datasets](#Datasets)
-- [ ] [Installation](#Installation) 
+- [X] [Installation](#Installation) 
 - [ ] [Models](#Models)
 - [ ] [Train and Test](#TrainAndTest)
 - [x] [Results](#Results)
@@ -17,6 +17,20 @@
 - [ ] [Acknowledgements](#Acknowledgements)
 
 ## <a name="datasets"></a>📊 Datasets
+
+## <a name="installation"></a>:wrench:Installation
+- Create and activate your environment
+  - `conda create -n your_env_name python=3.10.13`
+  - `conda activate your_env_name`
+- Install torch2.1.1+cu118
+  - `pip install torch==2.1.1 torchvision==0.16.1 torchaudio==2.1.1 --index-url https://download.pytorch.org/whl/cu118`
+- Install compressai
+  - `pip install compressai`
+- Requirements
+  - `pip install tensorboard scipy opencv-python timm numpy lmdb`
+- Install ``causal_conv1d`` and ``mamba``
+  - `pip install https://github.com/Dao-AILab/causal-conv1d/releases/download/v1.1.3.post1/causal_conv1d-1.1.3.post1+cu118torch2.1cxx11abiFALSE-cp310-cp310-linux_x86_64.whl`
+  - `pip install https://github.com/state-spaces/mamba/releases/download/v1.1.1/mamba_ssm-1.1.1+cu118torch2.1cxx11abiFALSE-cp310-cp310-linux_x86_64.whl`
 
 ## <a name='results'></a> 🔎 Results
 <details>
