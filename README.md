@@ -1,6 +1,6 @@
 # GTMVC
 
-[Hao Wei](https://scholar.google.com.hk/citations?user=hhNFVW0AAAAJ&hl=zh-CN), Yanhui Zhou, Chenyang Ge.
+[Hao Wei](https://scholar.google.com.hk/citations?user=hhNFVW0AAAAJ&hl=zh-CN), Yanhui Zhou, Xinyue Zhang, Chenyang Ge.
 
 #### 🔥🔥🔥 News
 
