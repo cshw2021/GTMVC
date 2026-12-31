@@ -4,6 +4,7 @@
 
 #### 🔥🔥🔥 News
 
+- **2026-12-31:** Our paper is accepted by Journal of Visual Communication and Image Representation.
 - **2026-01-30:** This repo is released.
 
 ## 🔗 Contents
