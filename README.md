@@ -9,15 +9,16 @@
 
 ## 🔗 Contents
 
-- [ ] [Datasets](#Datasets)
+- [x] [Datasets](#Datasets)
 - [X] [Installation](#Installation) 
 - [ ] [Models](#Models)
 - [ ] [Train and Test](#TrainAndTest)
 - [x] [Results](#Results)
 - [ ] [Citation](#Citation)
-- [ ] [Acknowledgements](#Acknowledgements)
+- [x] [Acknowledgements](#Acknowledgements)
 
 ## <a name="datasets"></a>📊 Datasets
+We train the GTMVC on the [REDS](https://seungjunnah.github.io/Datasets/reds.html) and [Vimeo-90k](https://toflow.csail.mit.edu/) dataset and evaluate it on the [REDS4](https://seungjunnah.github.io/Datasets/reds.html), [UVG](https://ultravideo.fi/dataset.html) and [MCL-JCV](https://mcl.usc.edu/mcl-jcv-dataset/) datasets. **You can refer to [LMDB](https://github.com/xinntao/EDVR/blob/master/docs/DatasetPreparation.md#Video-Super-Resolution), which could accelerate the IO and decompression speed during training.**
 
 ## <a name="installation"></a>:wrench:Installation
 - Create and activate your environment
